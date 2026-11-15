@@ -663,9 +663,11 @@
         "annotation_coverage": 1.0,
         "dataset_size": "235.76 MB",
         "dataset_size_bytes": 247211921,
-        "dataset_file_count": 40
+        "dataset_file_count": 40,
+        "annotated": true
       }
-    }
+    },
+    "n_images_in_annotated_splits": 20
   },
   "geographic_coverage": {
     "countries": [
@@ -687,52 +689,52 @@
   "authors": [
     {
       "name": "Ronny Stricker",
-      "affiliation": "Technische Universitat Ilmenau",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Technische Universität Ilmenau, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Dustin Aganian",
-      "affiliation": "Technische Universitat Ilmenau",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Technische Universität Ilmenau, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Maximilian Sesselmann",
-      "affiliation": "LEHMANN + PARTNER GmbH",
+      "affiliation": "LEHMANN + PARTNER GmbH, Erfurt, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Daniel Seichter",
-      "affiliation": "Technische Universitat Ilmenau",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Technische Universität Ilmenau, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Marius Engelhardt",
-      "affiliation": "Technische Universitat Ilmenau",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Technische Universität Ilmenau, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Roland Spielhofer",
-      "affiliation": "AIT Austrian Institute of Technology GmbH Center for Low-Emission Transport",
+      "affiliation": "AIT Austrian Institute of Technology GmbH, Center for Low-Emission Transport, Vienna, Austria",
       "role": "Dataset Creator"
     },
     {
       "name": "Matthias Hahn",
-      "affiliation": "AIT Austrian Institute of Technology GmbH Center for Low-Emission Transport",
+      "affiliation": "AIT Austrian Institute of Technology GmbH, Center for Low-Emission Transport, Vienna, Austria",
       "role": "Dataset Creator"
     },
     {
       "name": "Astrid Hautz",
-      "affiliation": "VIA IMC GmbH",
+      "affiliation": "VIA IMC GmbH, Berlin, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Klaus Debes",
-      "affiliation": "Technische Universitat Ilmenau",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Technische Universität Ilmenau, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Horst-Michael Gross",
-      "affiliation": "Technische Universitat Ilmenau",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Technische Universität Ilmenau, Ilmenau, Germany",
       "role": "Dataset Creator"
     }
   ],
@@ -746,7 +748,7 @@
     "request_email": "mailto:nikr-datasets-request@tu-ilmenau.de"
   },
   "citation": {
-    "bibtex": "@inproceedings{stricker2021road,\n  title = {Road Surface Segmentation - Pixel-Perfect Distress and Object Detection for Road Assessment},\n  author = {Stricker, Ronny and Aganian, Dustin and Sesselmann, Maximilian and Seichter, Daniel and Engelhardt, Marius and Spielhofer, Roland and Hahn, Matthias and Hautz, Astrid and Debes, Klaus and Gross, Horst-Michael},\n  booktitle = {IEEE International Conference on Automation Science and Engineering (CASE)},\n  pages = {1--8},\n  year = {2021},\n  doi = {10.1109/CASE49439.2021.9551591},\n  url = {https://ieeexplore.ieee.org/document/9551591}\n}"
+    "bibtex": "@inproceedings{stricker2021road,\n  title = {Road Surface Segmentation - Pixel-Perfect Distress and Object Detection for Road Assessment},\n  author = {Stricker, Ronny and Aganian, Dustin and Sesselmann, Maximilian and Seichter, Daniel and Engelhardt, Marius and Spielhofer, Roland and Hahn, Matthias and Hautz, Astrid and Debes, Klaus and Gross, Horst-Michael},\n  booktitle = {IEEE International Conference on Automation Science and Engineering (CASE)},\n  pages = {1789--1796},\n  year = {2021},\n  doi = {10.1109/CASE49439.2021.9551591},\n  url = {https://ieeexplore.ieee.org/document/9551591}\n}"
   },
   "tags": [
     "segmentation",
