@@ -4,7 +4,7 @@
     "id": "gaps10m-segmentation",
     "name": "GAPs10m",
     "short_name": "gaps10m-seg",
-    "description": "Segmentation packaging of GAPs 10m with pixel-level asphalt distress/object masks from top-down road-surface imagery.",
+    "description": "GAPs 10m is a German asphalt pavement dataset with pixel-level distress and object masks on top-down road-surface images.",
     "year": 2021,
     "family_name": "GAPs",
     "subset_name": "10m",
