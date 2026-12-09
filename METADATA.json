@@ -234,31 +234,6 @@
     "version": "road_damage_v2",
     "classes": [
       {
-        "canonical_name": "class.negative",
-        "display_name": "Negative",
-        "damage_family": "non_damage",
-        "damage_subtype": "negative",
-        "role": "negative",
-        "semantic_role": "absence",
-        "training_role": "negative",
-        "status": "stable",
-        "is_damage_target": false,
-        "aliases": [
-          "void",
-          "normal",
-          "intact",
-          "background"
-        ],
-        "source_labels": [
-          "void",
-          "normal"
-        ],
-        "taxonomy_source": "codebook",
-        "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
-        "mapping_confidence": "high"
-      },
-      {
         "canonical_name": "context.cobblestone",
         "display_name": "Cobblestone",
         "damage_family": "context_non_damage",
@@ -276,7 +251,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -297,18 +272,18 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "context.object_fixed",
-        "display_name": "Object Fixed",
+        "display_name": "Fixed Object",
         "damage_family": "context_non_damage",
         "damage_subtype": "object_fixed",
         "role": "context",
         "semantic_role": "non_road_context",
         "training_role": "context",
-        "status": "stable",
+        "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
           "object_fixed"
@@ -318,18 +293,18 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "context.object_mobile",
-        "display_name": "Object Mobile",
+        "display_name": "Mobile Object",
         "damage_family": "context_non_damage",
         "damage_subtype": "object_mobile",
         "role": "context",
         "semantic_role": "non_road_context",
         "training_role": "context",
-        "status": "stable",
+        "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
           "object_mobile"
@@ -339,7 +314,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -360,7 +335,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -381,7 +356,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -392,7 +367,7 @@
         "role": "context",
         "semantic_role": "non_road_context",
         "training_role": "context",
-        "status": "stable",
+        "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
           "surface_water_drain"
@@ -402,7 +377,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -423,7 +398,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -445,7 +420,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -467,14 +442,14 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "joint.expansion",
-        "display_name": "Expansion",
+        "display_name": "Expansion Joint",
         "damage_family": "joint_distress",
-        "damage_subtype": "expansion",
+        "damage_subtype": "expansion_joint",
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
@@ -488,12 +463,12 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "joint.generic",
-        "display_name": "Generic",
+        "display_name": "Joint",
         "damage_family": "joint_distress",
         "damage_subtype": "generic",
         "role": "context",
@@ -509,14 +484,14 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "joint.open",
-        "display_name": "Open",
+        "display_name": "Open Joint",
         "damage_family": "joint_distress",
-        "damage_subtype": "open",
+        "damage_subtype": "open_joint",
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
@@ -530,12 +505,12 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "patch.applied",
-        "display_name": "Applied",
+        "display_name": "Applied Patch",
         "damage_family": "patch_repair",
         "damage_subtype": "applied",
         "role": "repair",
@@ -551,12 +526,12 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "patch.inlaid",
-        "display_name": "Inlaid",
+        "display_name": "Inlaid Patch",
         "damage_family": "patch_repair",
         "damage_subtype": "inlaid",
         "role": "repair",
@@ -572,7 +547,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -595,7 +570,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -616,7 +591,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
