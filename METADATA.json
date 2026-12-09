@@ -17,13 +17,14 @@
     ],
     "damage_types": [
       "crack",
+      "joint_distress",
       "pothole"
     ],
     "task_classification": {
       "primary_task": "segmentation",
       "task_subtype": "semantic_segmentation"
     },
-    "label_taxonomy_version": "road_damage_v2.1",
+    "label_taxonomy_version": "road_damage_v2.2",
     "segmentation_type": "semantic_segmentation",
     "task_subtype": "semantic_segmentation",
     "family_name": "GAPs",
@@ -89,7 +90,10 @@
           "description": "GAPs10m class: applied_patch",
           "color": "#294F71",
           "canonical_name": "patch.applied",
-          "instances": 3
+          "instances": 3,
+          "source_values": [
+            2
+          ]
         },
         {
           "id": 2,
@@ -97,7 +101,10 @@
           "description": "GAPs10m class: cobblestone",
           "color": "#529EE2",
           "canonical_name": "context.cobblestone",
-          "instances": 2
+          "instances": 2,
+          "source_values": [
+            15
+          ]
         },
         {
           "id": 3,
@@ -105,7 +112,10 @@
           "description": "GAPs10m class: crack",
           "color": "#7BED54",
           "canonical_name": "crack",
-          "instances": 188
+          "instances": 188,
+          "source_values": [
+            4
+          ]
         },
         {
           "id": 4,
@@ -113,7 +123,10 @@
           "description": "GAPs10m class: curb",
           "color": "#A43DC5",
           "canonical_name": "context.curb",
-          "instances": 5
+          "instances": 5,
+          "source_values": [
+            14
+          ]
         },
         {
           "id": 5,
@@ -121,7 +134,10 @@
           "description": "GAPs10m class: drill_hole",
           "color": "#CD8C37",
           "canonical_name": "surface.drill_hole",
-          "instances": 3
+          "instances": 3,
+          "source_values": [
+            16
+          ]
         },
         {
           "id": 6,
@@ -129,7 +145,10 @@
           "description": "GAPs10m class: expansion_joint",
           "color": "#F6DBA8",
           "canonical_name": "joint.expansion",
-          "instances": 1
+          "instances": 1,
+          "source_values": [
+            13
+          ]
         },
         {
           "id": 7,
@@ -137,7 +156,10 @@
           "description": "GAPs10m class: inlaid_patch",
           "color": "#202B1A",
           "canonical_name": "patch.inlaid",
-          "instances": 12
+          "instances": 12,
+          "source_values": [
+            1
+          ]
         },
         {
           "id": 8,
@@ -145,7 +167,10 @@
           "description": "GAPs10m class: joint",
           "color": "#497A8B",
           "canonical_name": "joint.generic",
-          "instances": 7
+          "instances": 7,
+          "source_values": [
+            19
+          ]
         },
         {
           "id": 9,
@@ -153,7 +178,10 @@
           "description": "GAPs10m class: object_fixed",
           "color": "#72C9FC",
           "canonical_name": "context.object_fixed",
-          "instances": 2
+          "instances": 2,
+          "source_values": [
+            18
+          ]
         },
         {
           "id": 10,
@@ -161,7 +189,10 @@
           "description": "GAPs10m class: object_mobile",
           "color": "#9B196E",
           "canonical_name": "context.object_mobile",
-          "instances": 1
+          "instances": 1,
+          "source_values": [
+            17
+          ]
         },
         {
           "id": 11,
@@ -169,7 +200,10 @@
           "description": "GAPs10m class: open_joint",
           "color": "#C468DF",
           "canonical_name": "joint.open",
-          "instances": 2
+          "instances": 2,
+          "source_values": [
+            5
+          ]
         },
         {
           "id": 12,
@@ -177,7 +211,10 @@
           "description": "GAPs10m class: pothole",
           "color": "#EDB751",
           "canonical_name": "pothole",
-          "instances": 11
+          "instances": 11,
+          "source_values": [
+            6
+          ]
         },
         {
           "id": 13,
@@ -185,7 +222,10 @@
           "description": "GAPs10m class: road_marking",
           "color": "#1707C2",
           "canonical_name": "context.road_marking",
-          "instances": 47
+          "instances": 47,
+          "source_values": [
+            10
+          ]
         },
         {
           "id": 14,
@@ -193,7 +233,10 @@
           "description": "GAPs10m class: road_verge",
           "color": "#405634",
           "canonical_name": "context.road_verge",
-          "instances": 16
+          "instances": 16,
+          "source_values": [
+            20
+          ]
         },
         {
           "id": 15,
@@ -201,7 +244,10 @@
           "description": "GAPs10m class: scratch",
           "color": "#69A5A5",
           "canonical_name": "surface.scratch",
-          "instances": 7
+          "instances": 7,
+          "source_values": [
+            8
+          ]
         },
         {
           "id": 16,
@@ -209,7 +255,10 @@
           "description": "GAPs10m class: sealed_crack",
           "color": "#92F417",
           "canonical_name": "crack.sealed",
-          "instances": 23
+          "instances": 23,
+          "source_values": [
+            3
+          ]
         },
         {
           "id": 17,
@@ -217,7 +266,10 @@
           "description": "GAPs10m class: surface_water_drain",
           "color": "#BB4488",
           "canonical_name": "context.surface_water_drain",
-          "instances": 2
+          "instances": 2,
+          "source_values": [
+            11
+          ]
         },
         {
           "id": 18,
@@ -225,13 +277,33 @@
           "description": "GAPs10m class: vegetation",
           "color": "#E493F9",
           "canonical_name": "context.vegetation",
-          "instances": 13
+          "instances": 13,
+          "source_values": [
+            21
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "mask_pixel_value",
+        "read_as": "grayscale_8bit",
+        "non_class_values": [
+          {
+            "value": 0,
+            "name": "void",
+            "canonical_name": "class.ignore"
+          },
+          {
+            "value": 23,
+            "name": "normal",
+            "canonical_name": "background"
+          }
+        ],
+        "note": "Each class pixel value is listed in its source_values; void marks unannotated pixels and normal marks intact road. Codes 7 (raveling), 9 (bleeding), 12 (manhole) and 22 (induction loop) are defined by the source but do not occur in the frames counted here."
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "context.cobblestone",
@@ -239,19 +311,19 @@
         "damage_family": "context_non_damage",
         "damage_subtype": "cobblestone",
         "role": "context",
-        "semantic_role": "non_road_context",
+        "semantic_role": "road_feature",
         "training_role": "context",
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "cobblestone"
+          "Cobblestone"
         ],
         "source_labels": [
           "cobblestone"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Cobblestone or paver surface, distinct from asphalt or concrete pavement."
       },
@@ -261,19 +333,19 @@
         "damage_family": "context_non_damage",
         "damage_subtype": "curb",
         "role": "context",
-        "semantic_role": "non_road_context",
+        "semantic_role": "road_feature",
         "training_role": "context",
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "curb"
+          "Curb"
         ],
         "source_labels": [
           "curb"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Curb (kerb) along the road edge."
       },
@@ -288,6 +360,7 @@
         "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
+          "Fixed Object",
           "object_fixed"
         ],
         "source_labels": [
@@ -295,7 +368,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Static objects such as poles, posts or bollards."
       },
@@ -310,6 +383,7 @@
         "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
+          "Mobile Object",
           "object_mobile"
         ],
         "source_labels": [
@@ -317,7 +391,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Movable objects such as vehicles, people or bicycles."
       },
@@ -332,14 +406,14 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "road_marking"
+          "Road Marking"
         ],
         "source_labels": [
           "road_marking"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Painted road markings such as lane lines, crosswalks and arrows."
       },
@@ -354,14 +428,14 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "road_verge"
+          "Road Verge"
         ],
         "source_labels": [
           "road_verge"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Area beside the carriageway, such as a shoulder or grass verge."
       },
@@ -371,19 +445,19 @@
         "damage_family": "context_non_damage",
         "damage_subtype": "surface_water_drain",
         "role": "context",
-        "semantic_role": "non_road_context",
+        "semantic_role": "road_feature",
         "training_role": "context",
         "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
-          "surface_water_drain"
+          "Surface Water Drain"
         ],
         "source_labels": [
           "surface_water_drain"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Drainage inlet, gully or grate."
       },
@@ -398,14 +472,14 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "vegetation"
+          "Vegetation"
         ],
         "source_labels": [
           "vegetation"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Plants, grass or weeds, including growth through the pavement."
       },
@@ -420,40 +494,41 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "crack",
-          "cracked"
+          "Crack"
         ],
         "source_labels": [
           "crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
         "canonical_name": "crack.sealed",
         "display_name": "Sealed Crack",
-        "damage_family": "crack",
+        "damage_family": "crack_sealing",
         "damage_subtype": "sealed",
-        "role": "damage_target",
-        "semantic_role": "damage",
-        "training_role": "target",
-        "status": "provisional",
-        "is_damage_target": true,
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
+        "status": "stable",
+        "is_damage_target": false,
         "aliases": [
-          "sealed",
-          "sealed_crack"
+          "Sealed Crack"
         ],
         "source_labels": [
           "sealed_crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
-        "description": "Crack filled or sealed as a maintenance treatment, still counted as crack distress. Used when the source does not give the crack type."
+        "description": "Crack that has been filled or sealed as a maintenance treatment. Treated as repair context rather than open damage. Used when the source does not give the crack type.",
+        "resolved_attributes": {
+          "treatment_state": "sealed"
+        }
       },
       {
         "canonical_name": "joint.expansion",
@@ -466,14 +541,14 @@
         "status": "provisional",
         "is_damage_target": false,
         "aliases": [
-          "expansion_joint"
+          "Expansion Joint"
         ],
         "source_labels": [
           "expansion_joint"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Expansion joint that lets slabs or a bridge deck move."
       },
@@ -488,38 +563,38 @@
         "status": "provisional",
         "is_damage_target": false,
         "aliases": [
-          "joint"
+          "Joint"
         ],
         "source_labels": [
           "joint"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Joint between pavement slabs or sections, with no stated condition."
       },
       {
         "canonical_name": "joint.open",
         "display_name": "Open Joint",
-        "damage_family": "pavement_joint",
+        "damage_family": "joint_distress",
         "damage_subtype": "open_joint",
-        "role": "context",
-        "semantic_role": "road_feature",
-        "training_role": "context",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
         "status": "provisional",
-        "is_damage_target": false,
+        "is_damage_target": true,
         "aliases": [
-          "open_joint"
+          "Open Joint"
         ],
         "source_labels": [
           "open_joint"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
-        "description": "Joint whose filler is missing or deteriorated, leaving a visible gap."
+        "description": "Joint whose sealant or filler is missing or deteriorated, leaving an open gap that lets water in. A joint distress, unlike an intact joint."
       },
       {
         "canonical_name": "patch.applied",
@@ -532,14 +607,14 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "applied_patch"
+          "Applied Patch"
         ],
         "source_labels": [
           "applied_patch"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Patch laid on top of the existing surface, usually raised with visible edges."
       },
@@ -554,14 +629,14 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "inlaid_patch"
+          "Inlaid Patch"
         ],
         "source_labels": [
           "inlaid_patch"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Patch set flush into the surface after the damaged material was cut out."
       },
@@ -576,21 +651,20 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       },
       {
         "canonical_name": "surface.drill_hole",
         "display_name": "Drill Hole",
-        "description": "Core-sample hole drilled into the pavement for testing. Man-made, so not counted as pothole damage.",
         "damage_family": "surface_feature",
         "damage_subtype": "drill_hole",
         "role": "context",
@@ -599,17 +673,16 @@
         "status": "provisional",
         "is_damage_target": false,
         "aliases": [
-          "drill_hole",
-          "drill hole",
-          "core hole"
+          "Drill Hole"
         ],
         "source_labels": [
           "drill_hole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_type": "exact",
+        "mapping_confidence": "high",
+        "description": "Core-sample hole drilled into the pavement for testing. Man-made, so not counted as pothole damage."
       },
       {
         "canonical_name": "surface.scratch",
@@ -622,20 +695,21 @@
         "status": "provisional",
         "is_damage_target": false,
         "aliases": [
-          "scratch"
+          "Scratch"
         ],
         "source_labels": [
           "scratch"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Shallow linear surface marks, for example from dragged objects, without structural cracking."
       }
     ],
     "damage_types": [
       "crack",
+      "joint_distress",
       "pothole"
     ],
     "unresolved_labels": []
