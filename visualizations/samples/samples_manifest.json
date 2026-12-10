@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c4_inlaid_patch-road_marking-road_verge.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\16.jpg",
+      "source": "16.jpg",
       "classes": [
         "inlaid_patch",
         "road_marking",
@@ -53,7 +53,7 @@
     },
     {
       "file": "sample_02_c5_applied_patch-crack-open_joint.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\07.jpg",
+      "source": "07.jpg",
       "classes": [
         "applied_patch",
         "crack",
@@ -105,7 +105,7 @@
     },
     {
       "file": "sample_03_c5_crack-drill_hole-joint.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\01.jpg",
+      "source": "01.jpg",
       "classes": [
         "crack",
         "drill_hole",
@@ -157,7 +157,7 @@
     },
     {
       "file": "sample_04_c7_cobblestone-crack-curb.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\05.jpg",
+      "source": "05.jpg",
       "classes": [
         "cobblestone",
         "crack",
@@ -211,7 +211,7 @@
     },
     {
       "file": "sample_05_c5_crack-expansion_joint-joint.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\19.jpg",
+      "source": "19.jpg",
       "classes": [
         "crack",
         "expansion_joint",
@@ -263,7 +263,7 @@
     },
     {
       "file": "sample_06_c3_crack-joint-road_marking.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\17.jpg",
+      "source": "17.jpg",
       "classes": [
         "crack",
         "joint",
@@ -313,7 +313,7 @@
     },
     {
       "file": "sample_07_c5_curb-inlaid_patch-road_marking.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\15.jpg",
+      "source": "15.jpg",
       "classes": [
         "curb",
         "inlaid_patch",
@@ -365,7 +365,7 @@
     },
     {
       "file": "sample_08_c3_inlaid_patch-road_marking-sealed_crack.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\02.jpg",
+      "source": "02.jpg",
       "classes": [
         "inlaid_patch",
         "road_marking",
@@ -415,7 +415,7 @@
     },
     {
       "file": "sample_09_c5_cobblestone-crack-curb.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\06.jpg",
+      "source": "06.jpg",
       "classes": [
         "cobblestone",
         "crack",
@@ -467,7 +467,7 @@
     },
     {
       "file": "sample_10_c5_crack-inlaid_patch-pothole.jpg",
-      "source": "D:/PhD/Datasets/segmentation/GAPS10m/images\\00.jpg",
+      "source": "00.jpg",
       "classes": [
         "crack",
         "inlaid_patch",
